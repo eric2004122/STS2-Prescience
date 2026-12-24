@@ -9,23 +9,30 @@
 
 ## 安裝
 
-需要《殺戮尖塔 2》v0.115.0 以上，以及前置模組 **BaseLib** 3.4.5 以上。
+需要《殺戮尖塔 2》v0.115.0 以上，以及前置模組 **BaseLib** 3.4.5 以上（步驟 4 會裝）。
 
-1. 安裝 BaseLib：在 [Steam 工作坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127)訂閱，或從[它的 GitHub](https://github.com/Alchyr/BaseLib-StS2/releases/latest) 下載。
-2. 到[下載頁](https://github.com/eric2004122/STS2-Prescience/releases/latest)下載 `Prescience-v版本號.zip`。不要下載「Source code」，那裡面沒有模組。
-3. 在 Steam 收藏庫對《殺戮尖塔 2》按右鍵 →「管理」→「瀏覽本機檔案」，打開遊戲資料夾。裡面沒有 `mods` 資料夾的話，自己新增一個。
-4. 把壓縮檔裡的 `SpireOracle` 資料夾放進 `mods`，變成這樣：
+1. **下載天機**：到[下載頁](https://github.com/eric2004122/STS2-Prescience/releases/latest)下載 `Prescience-v版本號.zip`。不要下載「Source code」，那裡面沒有模組。
+2. **打開遊戲資料夾**：在 Steam 收藏庫對《殺戮尖塔 2》按右鍵 →「管理」→「瀏覽本機檔案」。裡面沒有 `mods` 資料夾的話，自己新增一個。
+3. **放進天機**：把壓縮檔裡的 `SpireOracle` 資料夾放進 `mods`。
+4. **安裝 BaseLib**，選一種就好：
+   - 在 [Steam 工作坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127)訂閱，Steam 會自動裝好（最簡單）。
+   - 從[它的 GitHub](https://github.com/Alchyr/BaseLib-StS2/releases/latest) 下載 `BaseLib.dll`、`BaseLib.json`、`BaseLib.pck`，在 `mods` 裡新增一個 `BaseLib` 資料夾，把三個檔案放進去。
+5. **開遊戲**。第一次使用模組時，遊戲會問要不要載入模組；同意後遊戲會自己關掉，再開一次就好。主選單出現「天機設定」按鈕，就是裝好了。
 
-   ```
-   Slay the Spire 2\
-   └─ mods\
-      └─ SpireOracle\
-         ├─ SpireOracle.dll
-         ├─ SpireOracle.json
-         └─ SpireOracle.pdb
-   ```
+裝好後的資料夾長這樣（BaseLib 用工作坊訂閱的話，不會有下面的 `BaseLib` 資料夾）：
 
-5. 開遊戲。第一次使用模組時，遊戲會問要不要載入模組；同意後遊戲會自己關掉，再開一次就好。
+```
+Slay the Spire 2\
+└─ mods\
+   ├─ SpireOracle\
+   │  ├─ SpireOracle.dll
+   │  ├─ SpireOracle.json
+   │  └─ SpireOracle.pdb
+   └─ BaseLib\
+      ├─ BaseLib.dll
+      ├─ BaseLib.json
+      └─ BaseLib.pck
+```
 
 **更新**：先關掉遊戲，刪掉舊的 `SpireOracle` 資料夾，再放新的進去。
 **移除**：刪掉 `mods` 裡的 `SpireOracle` 資料夾。
@@ -67,13 +74,15 @@ It does not change game rules or RNG; it only calculates the outcomes ahead of t
 
 ### Install
 
-Requires Slay the Spire 2 v0.115.0 or newer and the mod **BaseLib** 3.4.5 or newer.
+Requires Slay the Spire 2 v0.115.0 or newer and the mod **BaseLib** 3.4.5 or newer (installed in step 4).
 
-1. Install BaseLib from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) or from [its GitHub page](https://github.com/Alchyr/BaseLib-StS2/releases/latest).
-2. Get `Prescience-vX.Y.Z.zip` from the [download page](https://github.com/eric2004122/STS2-Prescience/releases/latest). Do not pick "Source code": it does not contain the mod.
-3. In your Steam library, right-click Slay the Spire 2 → Manage → Browse local files. If there is no `mods` folder there, create one.
-4. Copy the `SpireOracle` folder from the zip into `mods`, so that you have `Slay the Spire 2\mods\SpireOracle\SpireOracle.dll`.
-5. Start the game. The first time you use mods, it asks whether to load them. After you agree, the game closes by itself; just start it again.
+1. **Download Prescience**: get `Prescience-vX.Y.Z.zip` from the [download page](https://github.com/eric2004122/STS2-Prescience/releases/latest). Do not pick "Source code": it does not contain the mod.
+2. **Open the game folder**: in your Steam library, right-click Slay the Spire 2 → Manage → Browse local files. If there is no `mods` folder there, create one.
+3. **Add Prescience**: copy the `SpireOracle` folder from the zip into `mods`, so that you have `Slay the Spire 2\mods\SpireOracle\SpireOracle.dll`.
+4. **Install BaseLib**, one of these two ways:
+   - Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127); Steam installs it for you (easiest).
+   - Download `BaseLib.dll`, `BaseLib.json` and `BaseLib.pck` from [its GitHub page](https://github.com/Alchyr/BaseLib-StS2/releases/latest) and put all three in a new folder `mods\BaseLib`.
+5. **Start the game**. The first time you use mods, it asks whether to load them. After you agree, the game closes by itself; just start it again. When the main menu shows a "Prescience Settings" button, the mod is installed.
 
 **Update**: close the game, delete the old `SpireOracle` folder, then copy in the new one.
 **Remove**: delete the `SpireOracle` folder from `mods`.
