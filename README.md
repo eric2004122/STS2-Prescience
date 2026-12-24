@@ -3,7 +3,7 @@
 # 天機 (Prescience)
 
 《殺戮尖塔 2》模組：預知接下來的隨機結果。大多數預測用滑鼠指著才顯示，盡量用卡圖、遺物圖和圖示呈現。
-不會改變遊戲規則或隨機數，只是把結果先算出來給你看。
+不會改變遊戲規則或亂數，只是把結果先算出來給你看。
 
 **[下載最新版](https://github.com/eric2004122/STS2-Prescience/releases/latest)** ・ [Steam 工作坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3851143161) ・ [更新記錄](CHANGELOG.md) ・ [English](#english)
 
@@ -44,15 +44,15 @@ Slay the Spire 2\
 
 ## 會預測什麼
 
-- **地圖節點**：「?」會變成什麼、戰鬥獎勵、寶箱遺物、商店商品
-- **事件**與先古之民的選項結果
+- **地圖上的房間**：「?」會變成什麼、戰鬥獎勵、寶箱遺物、商店商品
+- **事件**與遠古之民的選項結果
 - **手牌**：隨機產生的牌、隨機目標、隨機選牌、會抽到哪幾張（含洗牌後）
 - **藥水**的隨機效果
 - **敵人頭上**直接顯示充能球回合結束的傷害、下一次中毒傷害與會不會被毒死；指著上毒的牌時在血條預覽毒傷害；激發閃電球、黑暗球、玻璃球會打誰
 - **角色頭上**直接顯示這回合會被打多少、扣完格擋剩多少血（含灼傷等回合結束傷害、寵物替你擋的傷害、孤注一擲）
 - 回合結束時「奔踏」會自動打出哪些牌、打誰；竊盜蚱蜢會偷走哪張牌
 - **抽牌堆**依實際抽牌順序編號，並預覽洗牌後的順序
-- 卡牌獎勵的重抽／獻祭、送貨員補貨、休息處挖掘、下一幕的先古之民、先古的選項與 Boss
+- 卡牌獎勵的重骰／犧牲、送貨員補貨、休息處挖掘、下一幕的頭目、遠古之民和會給的選項
 - **遺物**的隨機效果：多份卡牌獎勵、轉經輪等多給的獎勵、釣竿和戰鎚會升級哪張牌、木乃伊之手會讓哪張牌免費
 - **多人**：隊友的手牌、隊友這回合會被打多少、藥水丟給隊友的結果、隊友奧斯提的血條
 
@@ -91,7 +91,7 @@ Requires Slay the Spire 2 v0.115.0 or newer and the mod **BaseLib** 3.4.5 or new
 
 ### What it predicts
 
-- Map nodes, events and Ancient options, card rewards, treasure and shop contents
+- Rooms on the map, events and Ancient options, card rewards, treasure and shop contents
 - Random card generation, random targets, draws (including after a shuffle), potion effects
 - Orb damage, next Poison tick and Poison lethality shown on enemies, with a Poison preview on HP bars for poison cards; incoming damage and HP after block shown above your character (including The Gambit)
 - Which cards Stampede will auto-play at end of turn and whom they hit, and which card a Thieving Hopper will steal
@@ -103,5 +103,5 @@ Requires Slay the Spire 2 v0.115.0 or newer and the mod **BaseLib** 3.4.5 or new
 
 - Every feature can be toggled in the mod settings.
 - The UI follows the game language: English, Traditional Chinese, Simplified Chinese, Japanese and Korean (other languages use English).
-- Quick Load (F9) and Rewind: restart the current room, or use the clock button on the top bar to go back to any earlier room in this run. In multiplayer the host starts it and everyone goes back together once all players agree; every teammate needs the **same version** of Prescience.
+- Quick Reload (F9) and Rewind: restart the current room, or use the clock button on the top bar to go back to any earlier room in this run. In multiplayer the host starts it and everyone goes back together once all players agree; every teammate needs the **same version** of Prescience.
 - Fair Mode hides information you could not learn by save-scumming.
