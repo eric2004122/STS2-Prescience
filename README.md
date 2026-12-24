@@ -34,8 +34,8 @@ Slay the Spire 2\
       └─ BaseLib.pck
 ```
 
-**更新**：先關掉遊戲，刪掉舊的 `SpireOracle` 資料夾，再放新的進去。
-**移除**：刪掉 `mods` 裡的 `SpireOracle` 資料夾。
+- **更新**：先關掉遊戲，刪掉舊的 `SpireOracle` 資料夾，再放新的進去。
+- **移除**：刪掉 `mods` 裡的 `SpireOracle` 資料夾。
 
 ### 已經在 Steam 工作坊訂閱了？
 
@@ -84,8 +84,8 @@ Requires Slay the Spire 2 v0.115.0 or newer and the mod **BaseLib** 3.4.5 or new
    - Download `BaseLib.dll`, `BaseLib.json` and `BaseLib.pck` from [its GitHub page](https://github.com/Alchyr/BaseLib-StS2/releases/latest) and put all three in a new folder `mods\BaseLib`.
 5. **Start the game**. The first time you use mods, it asks whether to load them. After you agree, the game closes by itself; just start it again. When the main menu shows a "Prescience Settings" button, the mod is installed.
 
-**Update**: close the game, delete the old `SpireOracle` folder, then copy in the new one.
-**Remove**: delete the `SpireOracle` folder from `mods`.
+- **Update**: close the game, delete the old `SpireOracle` folder, then copy in the new one.
+- **Remove**: delete the `SpireOracle` folder from `mods`.
 
 **Already subscribed on the Workshop?** You can stay subscribed. If both copies are present, the game loads the newer version, or the one in `mods` if they are the same. The Workshop copy updates by itself, but new versions wait for Steam's review and can arrive later than here.
 
