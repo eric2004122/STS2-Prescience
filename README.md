@@ -44,7 +44,7 @@ Slay the Spire 2\
 
 ## 會預測什麼
 
-- **地圖上的房間**：「?」會變成什麼、戰鬥獎勵、寶箱遺物、商店商品
+- **地圖上的房間**：「?」會變成什麼、會遇到哪個事件和它有哪些選項、戰鬥獎勵、寶箱遺物、商店商品
 - **事件**與遠古之民的選項結果
 - **手牌**：隨機產生的牌、隨機目標、隨機選牌、會抽到哪幾張（含洗牌後）
 - **藥水**的隨機效果
@@ -91,7 +91,8 @@ Requires Slay the Spire 2 v0.115.0 or newer and the mod **BaseLib** 3.4.5 or new
 
 ### What it predicts
 
-- Rooms on the map, events and Ancient options, card rewards, treasure and shop contents
+- Rooms on the map: what "?" turns into, which event you will meet and what its options do, combat rewards, treasure and shop contents
+- Random results of event and Ancient options, and of card rewards
 - Random card generation, random targets, draws (including after a shuffle), potion effects
 - Orb damage, next Poison tick and Poison lethality shown on enemies, with a Poison preview on HP bars for poison cards; incoming damage and HP after block shown above your character (including The Gambit)
 - Which cards Stampede will auto-play at end of turn and whom they hit, and which card a Thieving Hopper will steal
